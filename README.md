@@ -1,4 +1,4 @@
-# Task 2 — AI Content Marketing Using No-Human Talking-Product UGC Ads
+# Task 2 — AI Content Marketing Using UGC Ads
 
 An agency-grade, reusable AI prompt engineering system for generating **scroll-stopping, No-Human AI Talking-Product UGC ads**—where the real product itself (a sweet inside a glass counter, a handwoven silk saree, a custom-ground coffee bag, a facial serum bottle, or a spiral-bound report) speaks directly to viewers across **Instagram Reels**, **Paid Meta/Instagram Ads**, and **YouTube Shorts**.
 
