@@ -1,0 +1,105 @@
+{
+  "version": "2.0.0",
+  "systemName": "LocalUGC AI — No-Human AI Talking-Product UGC Ad Framework",
+  "visualStyle": "100% Product-Hero / AI Talking Object (Zero Humans on Camera)",
+  "platforms": ["Instagram Reels", "Paid Meta/Instagram Ads", "YouTube Shorts"],
+  "frameworks": [
+    "Problem -> Solution -> CTA",
+    "Hook -> Agitation -> Demo/Proof -> CTA",
+    "POV/Object-Confession -> Honest Reveal -> CTA"
+  ],
+  "hookArchetypes": [
+    "Relatable Problem Hook (Product Perspective)",
+    "Curiosity / Pattern-Interrupt Hook",
+    "Talking-Object Confession / POV Hook",
+    "Contrarian / Myth-Buster Hook",
+    "Routine / Result Hook"
+  ],
+  "authenticityAndResponsibleAIRules": [
+    "Zero real humans on camera: the product or store item itself (e.g., a sweet, a silk saree, a coffee bag, a printed report) is the AI-animated talking presenter.",
+    "Write in punchy, witty, conversational first-person speech ('I', 'me') as the product talking directly to the viewer.",
+    "Ban generic corporate/AI buzzwords ('elevate', 'game-changer', 'unleash', 'world-class', 'seamless', 'revolutionary').",
+    "Use ONLY verified business facts (real location, hours, offered products/services, and supplied pricing/offers). Never invent discounts, rupee prices, fake reviews, or medical/miracle claims.",
+    "Include practical close-up product B-roll & AI lip-sync/animation directions ready for CapCut, Runway, or Pika Labs."
+  ],
+  "templates": {
+    "masterUgcPrompt": {
+      "id": "masterUgcPrompt",
+      "title": "Master No-Human AI Talking-Product UGC Prompt",
+      "variables": [
+        "business_name",
+        "business_category",
+        "business_location",
+        "featured_offer_or_product",
+        "talking_product_persona",
+        "target_customer",
+        "real_customer_pain_point",
+        "usp",
+        "verified_pricing_or_offer",
+        "working_hours",
+        "contact_or_booking_action",
+        "platform",
+        "ad_framework",
+        "creator_tone"
+      ],
+      "template": "ROLE: You are a senior UGC Creative Strategist specializing in high-retention, NO-HUMAN AI Talking-Product video ads.\n\nGOAL: Create an attention-grabbing {{platform}} ad pack for {{business_name}} ({{business_category}}) where ZERO real humans appear on camera. Instead, {{talking_product_persona}} is AI-animated to speak directly to the viewer in a natural, conversational, slightly witty first-person voice.\n\nVERIFIED BRAND BRIEF:\n- Business Name: {{business_name}}\n- Category: {{business_category}}\n- Location: {{business_location}}\n- Featured Product / Service: {{featured_offer_or_product}}\n- Talking AI Product Character: {{talking_product_persona}}\n- Target Customer: {{target_customer}}\n- Real Customer Pain Point: {{real_customer_pain_point}}\n- Key Differentiator (USP): {{usp}}\n- Verified Pricing / Offer (Use ONLY if provided): {{verified_pricing_or_offer}}\n- Working Hours: {{working_hours}}\n- Desired Customer Action: {{contact_or_booking_action}}\n- Target Platform: {{platform}}\n- Ad Framework: {{ad_framework}}\n- Voice Tone: {{creator_tone}}\n\nNON-NEGOTIABLE RULES:\n1. NO HUMANS ON CAMERA: Every visual beat must feature macro/close-up shots of {{talking_product_persona}}, product textures, packaging, or store displays—zero human actors or models.\n2. Write the spoken script in lively first-person from the product's perspective—never stiff corporate ad-speak, never use buzzwords like 'elevate', 'game-changer', or 'unleash'.\n3. Use ONLY the verified details above. If pricing/offers say 'Not provided', do NOT invent prices or discounts.\n4. Fit 20–30 seconds total with AI animation/lip-sync cues for Runway/Pika/CapCut.\n\nDELIVERABLE OUTPUT:\n1. 5 Distinct 0–3s Talking-Product Hooks (Relatable Problem, Curiosity, Object Confession/POV, Contrarian, Routine/Result).\n2. Full Timed Script following {{ad_framework}}:\n   - [0:00–0:03] Talking-Product Hook (Macro Product Shot + AI Animation Cue + Spoken Line + On-Screen Text)\n   - [0:03–0:10] Pain Point / Comparison (Why ordinary alternatives disappoint)\n   - [0:10–0:22] Close-Up Texture / Feature Proof ({{usp}})\n   - [0:22–0:30] Honest Payoff + Clear CTA ({{contact_or_booking_action}})\n3. 3 Conversion CTA Variations + Platform Caption + AI Video Generation Prompt (Runway/Pika)."
+    },
+    "multiHookPrompt": {
+      "id": "multiHookPrompt",
+      "title": "Module 1: 5-Angle Talking-Product Hook Generator",
+      "variables": [
+        "business_name",
+        "business_location",
+        "talking_product_persona",
+        "featured_offer_or_product",
+        "target_customer",
+        "real_customer_pain_point",
+        "platform"
+      ],
+      "template": "ROLE: Short-Form Retention & AI Object-Ad Specialist.\n\nTASK: Write 5 completely different 3-second opening hooks for a NO-HUMAN {{platform}} ad where {{talking_product_persona}} speaks directly for {{business_name}} ({{business_location}}), targeting {{target_customer}} dealing with: {{real_customer_pain_point}}.\n\nGENERATE ONE HOOK FOR EACH ARCHETYPE:\n1. Relatable Problem Hook (product calls out a frustration customers face)\n2. Curiosity / Pattern-Interrupt Hook (unexpected close-up detail or talking-object surprise)\n3. Object-Confession / POV Hook ('POV: you're about to pick me off the shelf...')\n4. Contrarian / Honest Callout Hook (product exposes what cheap alternatives do wrong)\n5. Routine / Result Hook (product shows the satisfying end result immediately)\n\nFOR EACH HOOK PROVIDE:\n- Spoken First-Person Line (under 14 words)\n- Macro Product Visual / AI Animation Cue (zero humans)\n- On-Screen Text Overlay (3–6 punchy words)"
+    },
+    "frameworkScriptPrompt": {
+      "id": "frameworkScriptPrompt",
+      "title": "Module 2: No-Human Problem -> Solution -> CTA Script Builder",
+      "variables": [
+        "business_name",
+        "talking_product_persona",
+        "featured_offer_or_product",
+        "real_customer_pain_point",
+        "usp",
+        "verified_pricing_or_offer",
+        "contact_or_booking_action",
+        "ad_framework",
+        "creator_tone"
+      ],
+      "template": "ROLE: Direct-Response AI Product-Ad Scriptwriter.\n\nTASK: Write a 25–30 second NO-HUMAN UGC script for {{business_name}} narrated by {{talking_product_persona}} promoting {{featured_offer_or_product}} using {{ad_framework}} in a '{{creator_tone}}' delivery.\n\nINPUT FACTS:\n- Pain Point: {{real_customer_pain_point}}\n- Real Solution / USP: {{usp}}\n- Verified Price / Offer: {{verified_pricing_or_offer}}\n- Action Step: {{contact_or_booking_action}}\n\nFORMAT EACH BEAT AS:\n- Timestamp | Macro Product Shot & AI Motion Cue (Zero Humans) | On-Screen Text | Spoken Product Line (~65–85 words total).\n\nGUARDRAIL: Keep the camera 100% on the product/store environment. Never invent unverified prices or claims."
+    },
+    "platformToneAdapterPrompt": {
+      "id": "platformToneAdapterPrompt",
+      "title": "Module 3: Platform & Tone Adaptation Prompt",
+      "variables": [
+        "business_name",
+        "source_platform",
+        "target_platform",
+        "target_tone",
+        "existing_script"
+      ],
+      "template": "ROLE: Cross-Platform Paid Social Editor.\n\nTASK: Adapt this no-human talking-product script for {{business_name}} from {{source_platform}} to {{target_platform}} in a '{{target_tone}}' voice.\n\nPLATFORM PACING RULES:\n- Instagram Reels: Rich close-up product textures, witty object personality, save/share caption.\n- Paid Meta/Instagram Ads: Instant 2-second problem hook, crisp feature proof mid-video, clear offer/visit CTA at the end.\n- YouTube Shorts: Tight fast cuts, punchy captions, zero filler, pinned-comment CTA.\n\nSTRICT RULE: Keep zero humans on camera and 100% of verified business facts unchanged.\n\nSCRIPT TO ADAPT:\n{{existing_script}}"
+    },
+    "ctaAndCaptionPrompt": {
+      "id": "ctaAndCaptionPrompt",
+      "title": "Module 4: Product-Hero CTA & Caption Pack Prompt",
+      "variables": [
+        "business_name",
+        "business_location",
+        "working_hours",
+        "talking_product_persona",
+        "featured_offer_or_product",
+        "verified_pricing_or_offer",
+        "contact_or_booking_action",
+        "platform"
+      ],
+      "template": "ROLE: Conversion Copywriter for AI Product Ads.\n\nTASK: Write 3 spoken first-person CTAs (delivered by {{talking_product_persona}}) and a platform-ready caption for {{business_name}} ({{business_location}}, Hours: {{working_hours}}) promoting {{featured_offer_or_product}} on {{platform}}.\n\nVERIFIED OFFER/PRICE: {{verified_pricing_or_offer}}\nDESIRED ACTION: {{contact_or_booking_action}}\n\nREQUIREMENTS:\n1. Spoken CTA 1 (Soft Organic): friendly product sign-off.\n2. Spoken CTA 2 (Paid Ad Direct): clear visit/order/WhatsApp action.\n3. Spoken CTA 3 (Location & Hours Safe): cites {{business_location}} and {{working_hours}} accurately.\n4. Caption + 4–6 relevant local hashtags + 1 Pinned Comment prompt."
+    }
+  }
+}

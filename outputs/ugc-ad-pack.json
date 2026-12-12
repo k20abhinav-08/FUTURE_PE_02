@@ -1,0 +1,115 @@
+{
+  "packVersion": "2.0.0",
+  "visualFormat": "No-Human AI Talking-Product UGC (Zero Humans on Camera)",
+  "generatedBy": "LocalUGC AI Prompt System",
+  "brands": [
+    {
+      "id": "blue-tokai-indiranagar",
+      "isPrimaryRealClient": true,
+      "businessName": "Blue Tokai Coffee Roasters — Indiranagar",
+      "category": "Cafe & Restaurant",
+      "talkingProductPersona": "Freshly Roasted Single-Origin Bean Pack & Iced Pour-Over Glass",
+      "location": "No. 24, 1st Main, 3rd Cross Road, Defence Colony, Indiranagar, Domlur, Bengaluru 560008",
+      "hours": "8:00 AM – 11:00 PM Daily",
+      "contact": "+91 9810157426",
+      "hooks": [
+        { "archetype": "Relatable Problem", "spoken": "Stop making me taste bitter—you're using the wrong grind size!", "textOverlay": "Why your home coffee tastes bitter" },
+        { "archetype": "Curiosity", "spoken": "Look closely—I wasn't sitting in a warehouse for six months.", "textOverlay": "Roasted fresh, not stale" },
+        { "archetype": "Object Confession / POV", "spoken": "POV: You just packed me in your office bag because you refuse bad machine coffee.", "textOverlay": "2-minute office pour-over" },
+        { "archetype": "Contrarian", "spoken": "Don't buy one random pre-ground jar for every coffee maker you own.", "textOverlay": "Grind matters more than you think" },
+        { "archetype": "Routine / Result", "spoken": "Need a calm Indiranagar spot open till 11 PM with real sourdough? I'm waiting.", "textOverlay": "Defence Colony • Till 11 PM" }
+      ],
+      "platformsCovered": ["Instagram Reels", "Paid Meta/Instagram Ads"],
+      "ctas": [
+        "Save this spot in Defence Colony, Indiranagar—open till 11 PM daily.",
+        "Call +91 9810157426 or drop into No. 24, 1st Main to pick your single-origin roast."
+      ]
+    },
+    {
+      "id": "kesar-heritage-mithai",
+      "isPrimaryRealClient": false,
+      "businessName": "Kesar Heritage Mithai & Bakes",
+      "category": "Sweet Shop & Bakery",
+      "talkingProductPersona": "Golden Pure-Ghee Motichoor Ladoo & Kaju Katli inside Glass Counter",
+      "location": "4th Block Shopping Complex, Jayanagar, Bengaluru",
+      "hours": "8:30 AM – 9:30 PM Daily",
+      "contact": "+91 98801 44556",
+      "hooks": [
+        { "archetype": "Relatable Problem", "spoken": "Please don't gift people dry, week-old factory sweets this season!", "textOverlay": "Made fresh every morning" },
+        { "archetype": "Curiosity", "spoken": "Look through this glass counter—I was literally rolled at 7 AM today.", "textOverlay": "Inside the glass counter" },
+        { "archetype": "Object Confession / POV", "spoken": "POV: You're the Kaju Katli everyone fights over first in the gift box.", "textOverlay": "Pure ghee • No preservatives" },
+        { "archetype": "Contrarian", "spoken": "Real mithai doesn't need artificial preservatives—it just needs small morning batches.", "textOverlay": "Zero preservatives" },
+        { "archetype": "Routine / Result", "spoken": "Need 20 corporate hampers plus a 100% eggless cake in one stop? Say hi to me.", "textOverlay": "Hampers ₹450+ • Eggless cakes" }
+      ],
+      "platformsCovered": ["Instagram Reels", "Paid Meta/Instagram Ads"],
+      "ctas": [
+        "Call +91 98801 44556 or visit 4th Block Shopping Complex, Jayanagar (8:30 AM – 9:30 PM daily).",
+        "Pre-order festive hampers 3 days ahead for complimentary custom gift tags."
+      ]
+    },
+    {
+      "id": "kaveri-silk-sarees",
+      "isPrimaryRealClient": false,
+      "businessName": "Kaveri Silk & Saree Emporium",
+      "category": "Saree & Ethnic Wear Boutique",
+      "talkingProductPersona": "Handwoven Kanjeevaram Silk Saree with Gold-Toned Zari Border",
+      "location": "11th Main, 4th Block, Jayanagar, Bengaluru",
+      "hours": "10:30 AM – 8:30 PM Daily",
+      "contact": "+91 98455 66778",
+      "hooks": [
+        { "archetype": "Relatable Problem", "spoken": "Stop scrolling—have you ever ordered a saree online and got stiff plastic-feeling cloth instead?", "textOverlay": "Touch & check before buying" },
+        { "archetype": "Curiosity", "spoken": "Zoom in on my pallu weave—machines can't fake this drape.", "textOverlay": "Pure zari border detail" },
+        { "archetype": "Object Confession / POV", "spoken": "POV: You're picking the wedding saree that still looks timeless in photos 20 years later.", "textOverlay": "Timeless handloom silk" },
+        { "archetype": "Contrarian", "spoken": "You don't need 50 flashy racks—you need one honest boutique that shows real weaves up close.", "textOverlay": "Curated silk weaves" },
+        { "archetype": "Routine / Result", "spoken": "Wedding shopping in Jayanagar? Wait till you see how my border catches natural light.", "textOverlay": "11th Main, Jayanagar" }
+      ],
+      "platformsCovered": ["Instagram Reels", "YouTube Shorts"],
+      "ctas": [
+        "WhatsApp +91 98455 66778 for live weave previews or visit 11th Main, Jayanagar 4th Block (10:30 AM – 8:30 PM)."
+      ]
+    },
+    {
+      "id": "aura-glow-salon",
+      "isPrimaryRealClient": false,
+      "businessName": "Aura Glow Beauty Salon & Studio",
+      "category": "Beauty Salon & Spa",
+      "talkingProductPersona": "Hydrating Facial Serum Bottle & Sanitized Ceramic Styling Brush",
+      "location": "4th Block, Koramangala, Bengaluru",
+      "hours": "10:00 AM – 8:30 PM (Tue–Sun; Closed Mondays)",
+      "contact": "+91 98450 11223",
+      "hooks": [
+        { "archetype": "Relatable Problem", "spoken": "Stop letting salons slap random creams on your face without checking your skin first!", "textOverlay": "Skin-type check first" },
+        { "archetype": "Curiosity", "spoken": "Notice how clean my bristles are? Everything here is sanitized before every single slot.", "textOverlay": "Sanitized tools" },
+        { "archetype": "Object Confession / POV", "spoken": "POV: I'm the hydrating serum waiting for your quiet Tue–Thu afternoon facial.", "textOverlay": "15% off before 4 PM" },
+        { "archetype": "Contrarian", "spoken": "Good skin doesn't need pushy 10-step upsells—just gentle care matched to your skin.", "textOverlay": "Zero pushy upsells" },
+        { "archetype": "Routine / Result", "spoken": "Haircuts from ₹600 and facials from ₹1,200—with prices told upfront.", "textOverlay": "Upfront salon rates" }
+      ],
+      "platformsCovered": ["Paid Meta/Instagram Ads", "Instagram Reels"],
+      "ctas": [
+        "Call +91 98450 11223 (Tue–Sun, 10 AM–8:30 PM) to lock your consultation slot.",
+        "First weekday facial (Tue–Thu before 4 PM) gets 15% off."
+      ]
+    },
+    {
+      "id": "swiftprint-xerox",
+      "isPrimaryRealClient": false,
+      "businessName": "SwiftPrint Xerox & Document Hub",
+      "category": "Xerox & Printing Centre",
+      "talkingProductPersona": "Freshly Spiral-Bound Project Report on Laser Printer",
+      "location": "8th Cross, Malleshwaram, Bengaluru",
+      "hours": "8:00 AM – 9:30 PM (Mon–Sat); 10:00 AM – 6:00 PM (Sun)",
+      "contact": "+91 99002 33445",
+      "hooks": [
+        { "archetype": "Relatable Problem", "spoken": "Don't make me wait in a 40-minute Xerox line right before your 9 AM class!", "textOverlay": "Skip the print queue" },
+        { "archetype": "Curiosity", "spoken": "I was printed and bound before my owner even left home—want to know how?", "textOverlay": "WhatsApp PDF -> Pickup" },
+        { "archetype": "Object Confession / POV", "spoken": "POV: I'm an 80-page colour thesis bound the same day with zero USB drama.", "textOverlay": "Same-day binding" },
+        { "archetype": "Contrarian", "spoken": "Stop hunting for pen drives—just send my PDF on WhatsApp instead.", "textOverlay": "No pen drive needed" },
+        { "archetype": "Routine / Result", "spoken": "₹1.50 a page for crisp B&W and ₹35 spiral binding—ready on 8th Cross.", "textOverlay": "Clear upfront rates" }
+      ],
+      "platformsCovered": ["YouTube Shorts", "Instagram Reels"],
+      "ctas": [
+        "WhatsApp your PDF to +91 99002 33445 or email print@swiftprinthub.example before arriving."
+      ]
+    }
+  ]
+}
