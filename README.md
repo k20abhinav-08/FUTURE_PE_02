@@ -41,4 +41,4 @@ All reusable prompts live in [prompts/ugc-prompt-templates.json](prompts/ugc-pro
 - **Generated UGC Video Output:** [outputs/Video/Sweet Ad.mp4](outputs/Video/Sweet%20Ad.mp4) — AI Talking-Product Sweet Shop Ad (*Kesar Heritage Mithai & Bakes*)
 - `prompts/` — [ugc-prompt-templates.json](prompts/ugc-prompt-templates.json) & [UGC_PROMPT_SYSTEM.md](prompts/UGC_PROMPT_SYSTEM.md) (Master & Module prompts + variable schema)
 - `outputs/` — [UGC_AD_CONTENT_PACK.md](outputs/UGC_AD_CONTENT_PACK.md), [ugc-ad-pack.json](outputs/ugc-ad-pack.json), [outputs/README.md](outputs/README.md), and `Video/Sweet Ad.mp4` (`5` local brands, `25` hooks, timed scripts, CTAs, captions)
-- `docs/` — [LINKEDIN_AND_CLIENT_HANDOFF.md](docs/LINKEDIN_AND_CLIENT_HANDOFF.md) (Runway/Pika/CapCut No-Human video prompts + LinkedIn showcase) and [PE Task 2.txt](docs/PE%20Task%202.txt) (Assignment brief)
+- `docs/` — [LINKEDIN_AND_CLIENT_HANDOFF.md](docs/LINKEDIN_AND_CLIENT_HANDOFF.md) (Runway/Pika/CapCut No-Human video prompts + LinkedIn showcase)
